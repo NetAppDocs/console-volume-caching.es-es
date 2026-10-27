@@ -4,7 +4,7 @@ permalink: get-started/cache-quick-start.html
 keywords: how to get started with Volume Caching, Volume Caching quick start 
 summary: Comience a utilizar el almacenamiento en caché de volumen en unos pocos pasos. 
 ---
-= Inicio rápido para el almacenamiento en caché de volumen
+= Guía de inicio rápido para NetApp Volume Caching
 :hardbreaks:
 :allow-uri-read: 
 :icons: font
@@ -28,6 +28,6 @@ Esto es lo que podrías hacer a continuación.
 
 [role="quick-margin-list"]
 * link:../use/cache-create.html["Crear un caché"] .
-* link:../use/cache-use-overview.html["Administrar un caché, editar un caché, cambiar el tamaño de un caché o eliminar un caché"] .
+* link:../use/cache-manage.html["Administrar un caché"].
 * link:../use/monitor-jobs.html["Supervisar las operaciones de almacenamiento en caché de volumen"].
 

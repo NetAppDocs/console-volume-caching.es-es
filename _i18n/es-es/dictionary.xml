@@ -42,7 +42,6 @@
   <block id="4a43cddfeeabba4570c14c252dec0bd1" category="list-text">Inicie sesión en la consola.</block>
   <block id="685bf0c6938aac694b7f715ca5ab7594" category="list-text">Desde la navegación izquierda de la Consola, seleccione *Movilidad* &gt; *Almacenamiento en caché de volumen*.</block>
   <block id="e9d0563880c518332c5657bb388dc935" category="inline-image-macro">Imagen de la página de destino para el almacenamiento en caché de volumen.</block>
-  <block id="783400bbca91266f6f919a9d8401a790" category="doc">Requisitos previos del almacenamiento en caché de volumen</block>
   <block id="84804abf3404a430e85ae3299587a6b0" category="paragraph">Comience verificando la preparación de su entorno operativo, inicio de sesión, acceso a la red y navegador web.</block>
   <block id="9e25219bfef39dc2d94805b599244f8d" category="list-text">ONTAP 9.8 y posteriores</block>
   <block id="6bc8ee47a10f11a50d1b88f0e1669fee" category="list-text">Permisos de ONTAP del administrador del clúster</block>
@@ -65,8 +64,6 @@
   <block id="d2b78bb589121de795035bc504cc0150" category="paragraph">Esto es lo que podrías hacer a continuación.</block>
   <block id="15a05e063d4c5c1c840a1358ea5e2f1a" category="inline-link-macro">Crear un caché</block>
   <block id="6d8c022b864e0ac2a0521e01b0a148ef" category="list-text"><block ref="08994cd66141241fcfdbc13ed0e82eff" category="inline-link-macro-rx"></block> .</block>
-  <block id="36d2dfb130cc56d5eda3b8749b5bd6df" category="inline-link-macro">Administrar un caché, editar un caché, cambiar el tamaño de un caché o eliminar un caché</block>
-  <block id="7feb77d14601611c1fbc66f8aea36e7b" category="list-text"><block ref="06832ac35077da45cc1af571e236bfcd" category="inline-link-macro-rx"></block> .</block>
   <block id="b5b8e67d6a37d24ad73c89e4c7ac8c9e" category="inline-link-macro">prerrequisitos</block>
   <block id="28afabf1cd8784eb84b3926b994169ea" category="list-text">Revisar<block ref="c6b48cc2d47e2f989af724d3298e55c0" category="inline-link-macro-rx"></block> para garantizar que su entorno esté preparado.</block>
   <block id="3847705074d8f4f4a3ad3b8e472e4a7c" category="list-text">Crear un agente de consola.</block>
@@ -193,9 +190,6 @@
   <block id="423f18c1cd7d2cab76c65e9cbd30b5d2" category="paragraph">El volumen de caché se redimensionará al nuevo porcentaje.</block>
   <block id="0f024621e0673f1f4e657983682d6e72" category="list-text">Seleccione *Eliminar*.</block>
   <block id="9b4532069e9bc4e1de3c019493dc5ee0" category="list-text">Marcar la casilla.</block>
-  <block id="086ae240dc59a72dee947da562cf17da" category="list-text"><block ref="638e664503cbc2b4d03651ad48f065e4" category="inline-link-macro-rx"></block> .</block>
-  <block id="57eaca7fde0d682a5f4bb1194791b589" category="inline-link-macro">Cambiar la política de exportación y redimensionar un caché</block>
-  <block id="403db9049e8fc74fb1c958367db6cfab" category="list-text"><block ref="63c74ca1cdc9ec0d7fd9f52c97b2e161" category="inline-link-macro-rx"></block> .</block>
   <block id="08f83993cc2b93af6175018abeb278b0" category="summary">El almacenamiento en caché de volumen proporciona un volumen persistente y escribible en un lugar remoto. Puede utilizar el almacenamiento en caché de volumen de NetApp para acelerar el acceso a los datos o para descargar el tráfico de volúmenes con mucho acceso. Los volúmenes de caché son ideales para cargas de trabajo de lectura intensiva, especialmente cuando los clientes necesitan acceder a los mismos datos repetidamente.</block>
   <block id="da27a3a4029fc8a5d227b9d73327f99d" category="list-text">Desde el menú de la NetApp Console , seleccione *Administración* &gt; *Auditoría*.</block>
   <block id="cb7056f588b57ee15c8c6aa56fe4dd4a" category="list-text">Opcionalmente, filtre por tiempo, servicio, acción, agente, recurso, usuario o estado.</block>
@@ -217,7 +211,6 @@
   <block id="4b2fc04d71554e53f61c6c4001e2b287" category="paragraph">Con BlueXP Volume Caching, tiene capacidades de almacenamiento en caché para la nube, específicamente para Amazon FSx for NetApp ONTAP, Cloud Volumes ONTAP y entornos de trabajo locales.</block>
   <block id="033e2516825fa188c29e35e7c32156f0" category="doc">El almacenamiento en caché de volumen de BlueXP ahora es almacenamiento en caché de volumen</block>
   <block id="81f5cfd86553bef12a7f07a5e054d153" category="paragraph">El almacenamiento en caché de volumen de BlueXP ha cambiado de nombre a Almacenamiento en caché de volumen.</block>
-  <block id="944de674eb4a05a94f0f416e5231a567" category="doc">Preguntas frecuentes sobre el almacenamiento en caché de volumen</block>
   <block id="b2220f076c005c14cef060497d839343" category="paragraph">¿Necesita una licencia para utilizar el almacenamiento en caché de volumen? No se requiere un archivo de licencia de NetApp (NLF).</block>
   <block id="f788ef9bf8e4b88d2e7224fcf76da51b" category="paragraph">¿Cómo habilitar el almacenamiento en caché de volumen? El almacenamiento en caché de volumen no requiere ninguna habilitación. La opción Almacenamiento en caché de volumen aparece automáticamente en la navegación izquierda de la NetApp Console .</block>
   <block id="f5bcb165d2c026accbfd21dc4ade2dd0" category="summary">El almacenamiento en caché de volumen proporciona un volumen persistente y escribible en un lugar remoto. Puede utilizar el almacenamiento en caché de volumen para acelerar el acceso a los datos o para descargar el tráfico de volúmenes con mucho acceso. Los volúmenes de caché son ideales para cargas de trabajo de lectura intensiva, especialmente cuando los clientes necesitan acceder a los mismos datos repetidamente.</block>
@@ -231,7 +224,6 @@
   <block id="6596318b2186d863bd6851ede5ee91c9" category="section-title">Cómo funciona el almacenamiento en caché de volumen</block>
   <block id="72e2b4490e5fa25b9d294507a160d51d" category="paragraph">El almacenamiento en caché de volumen lee las solicitudes si el volumen de caché contiene los datos solicitados por el cliente. De lo contrario, el servicio de almacenamiento en caché de volumen solicita los datos del volumen de origen y los almacena antes de atender la solicitud del cliente. Las solicitudes posteriores de datos se atienden directamente desde el volumen de caché. Esto mejora el rendimiento cuando se accede repetidamente a los mismos datos, porque después de la primera solicitud, los datos ya no necesitan viajar a través de la red ni ser servidos desde un sistema sobrecargado.</block>
   <block id="0984bad2a8a496db79f029c55177dd85" category="summary">Comience a utilizar el almacenamiento en caché de volumen accediendo al servicio en la NetApp Console.</block>
-  <block id="522d9bd14dfc30e55cb7209adfdb8eea" category="doc">Acceso al almacenamiento en caché de volumen</block>
   <block id="006e769dfd8965eab4630dcb8377c3ea" category="paragraph">Utilice la NetApp Console para acceder a la opción de almacenamiento en caché de volumen.</block>
   <block id="0d9a145dab06760ec0b417a281a1268b" category="paragraph">Aparece el panel de control de almacenamiento en caché de volumen. <block ref="1d5ddc4a04ccc8130b7d403f1b6e6b88" category="inline-image-macro-rx" type="image"></block></block>
   <block id="f0b492dd4990a6b43e64e6f06e156df2" category="inline-link-macro">Configurar el almacenamiento en caché de volumen</block>
@@ -239,17 +231,13 @@
   <block id="7ee2d9ffe0860e3636b0a8afa7656d0a" category="summary">Comience a utilizar el almacenamiento en caché de volumen verificando la compatibilidad con su entorno, acceso a la red, inicio de sesión y navegador web.</block>
   <block id="6be39a76555626ccc4abd6cbf047cdd4" category="paragraph">Para utilizar el almacenamiento en caché de volumen, debe asegurarse de que su entorno cumpla con todos los requisitos.</block>
   <block id="2d8cece0049367991b914b6b1a3c3f95" category="summary">Comience a utilizar el almacenamiento en caché de volumen en unos pocos pasos.</block>
-  <block id="1970c0c9f9c999a61d6932701ece9ead" category="doc">Inicio rápido para el almacenamiento en caché de volumen</block>
   <block id="b3652feb277631ac5ea4ae7697ca0544" category="paragraph">A continuación se muestra una descripción general de los pasos necesarios para comenzar a utilizar el almacenamiento en caché de volumen. Los enlaces dentro de cada paso lo llevarán a una página que proporciona más detalles.</block>
   <block id="a2ebee079f16a4dd5be0168a3956a0c0" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> Configurar el almacenamiento en caché de volumen</block>
   <block id="503192a68053645c73e6980f1ccb3ccb" category="inline-link-macro">Supervisar las operaciones de almacenamiento en caché de volumen</block>
   <block id="3edd8a9fa9947416caecc886e46fdaed" category="list-text"><block ref="a01ab11ac22ae6b95a3895f32824a3bb" category="inline-link-macro-rx"></block>.</block>
   <block id="ada3c6bfdc22ece41e035ddca47abb5d" category="summary">Para utilizar el almacenamiento en caché de volumen, realice unos pocos pasos para configurarlo.</block>
   <block id="14b492c5a59daceff1c47e1fa3ab1153" category="list-text">Cree sistemas que puedan soportar el almacenamiento en caché de volumen.</block>
-  <block id="0a063cd26a1bbcc09925261862a0a057" category="doc">Limitaciones conocidas del almacenamiento en caché de volumen</block>
-  <block id="55faa3077ad6eac1174df58be9138964" category="doc">Novedades en el almacenamiento en caché de volumen</block>
   <block id="edab0746c168cf99de3d1184db89eae9" category="paragraph">Descubra las novedades en el almacenamiento en caché de volumen.</block>
-  <block id="2596872be52ae24ad1bcecec5ebebdf5" category="doc">Crear un caché usando Volume Caching</block>
   <block id="40bffc6e5a41371152da5daf50118a7c" category="paragraph">El almacenamiento en caché de volumen proporciona un volumen persistente y escribible en un lugar remoto. Puede utilizar el almacenamiento en caché de volumen para acelerar el acceso a los datos o para descargar el tráfico de volúmenes con mucho acceso. Los volúmenes almacenados en caché son ideales para cargas de trabajo de lectura intensiva, especialmente cuando los clientes necesitan acceder a los mismos datos repetidamente. Puede crear almacenamiento en caché de volumen entre Amazon FSx para ONTAP, Cloud Volumes ONTAP y ONTAP local con uno o más volúmenes de origen del sistema de origen como origen de caché. Luego, elige la máquina virtual de almacenamiento para los volúmenes de caché.</block>
   <block id="ab380cc6aa3b67ca5f33cf0f42933ba2" category="section-title">Pasos desde la página de inicio de Almacenamiento en caché de volumen</block>
   <block id="d8de82c9c43ef18d8abcf4c2453d43d6" category="paragraph">Llegará a la página del Panel de control de almacenamiento en caché de volumen. Cuando comience a utilizar la opción de almacenamiento en caché de volumen, deberá agregar la información de caché. Más tarde aparece el Panel de control y se muestran datos sobre los cachés.</block>
@@ -259,21 +247,15 @@
   <block id="affcb246f5ad24ec6b828f8924c8d053" category="list-text">Editar un almacenamiento en caché de volumen y cambiar su tamaño, etc. Editar tendrá la opción de ver y cambiar otras propiedades, y se agregarán más propiedades en editar en las próximas versiones.</block>
   <block id="b7ccf72261654a1124ca86db25a61682" category="list-text">Desde el panel de navegación izquierdo de la NetApp Console , seleccione *Movilidad* &gt; *Almacenamiento en caché de volumen*.</block>
   <block id="83c798e0c9245ebfa233ca02f0ce296c" category="paragraph">Si ya no necesitas el caché, puedes eliminarlo. Esto elimina la relación de almacenamiento en caché de volumen y elimina el caché de volumen de destino.</block>
-  <block id="a4728e0d5e034526a76a2bcf15fc2fb5" category="doc">Descripción general del uso del almacenamiento en caché de volumen</block>
-  <block id="15e2bee7208afa4bce8f49e8622cfeb3" category="paragraph">Al utilizar el almacenamiento en caché de volumen, puede lograr los siguientes objetivos:</block>
-  <block id="d98e80f17411ff34bd8cefdeb4d9c9ca" category="list-text"><block ref="a01ab11ac22ae6b95a3895f32824a3bb" category="inline-link-macro-rx"></block> en la página Auditoría de la NetApp Console .</block>
-  <block id="cdbe10615b18836cd5229608034b3885" category="doc">Supervisar trabajos de almacenamiento en caché de volumen en la página Auditoría</block>
   <block id="bfa48a0000150f1a127692fcbbd95675" category="paragraph">Puede supervisar todos los trabajos de almacenamiento en caché de volumen y determinar su progreso mediante la página Auditoría de la NetApp Console .</block>
   <block id="6f267103f7f652e22e0ead9f66014cd4" category="sidebar">NetApp Volume Caching</block>
   <block id="c16fdea743f635a195afe62e710ad0e4" category="sidebar">Novedades en el almacenamiento en caché de volumen</block>
   <block id="c36dbd5882b0638107e564376ac7202c" category="sidebar">Acceda a la opción de almacenamiento en caché de volumen</block>
   <block id="ddd8febf1be514ee5966f657288dabb1" category="sidebar">Usar almacenamiento en caché de volumen</block>
-  <block id="cfa34b29283f7edb5353b2f0136a0382" category="sidebar">Descripción general del uso del almacenamiento en caché de volumen</block>
   <block id="aaac6bc909fa38965c87187f77135ba2" category="sidebar">Supervisar trabajos de almacenamiento en caché de volumen</block>
   <block id="5d242f37d3e1a8b2a39ebe59f053d249" category="paragraph">*¿Cuál es la URL del almacenamiento en caché de volúmenes?* Para la URL, en un navegador, introduce:<block ref="50afa4cc4e54d55b53b9cfffe1bc930c" category="inline-link-rx"></block> para acceder a la NetApp Console.</block>
   <block id="e3fe60bde26f43a3a5d1ce1113e7cf59" category="paragraph">Obtén más información sobre el <block ref="1d67e8a78a200565a68ec48273c17246" category="inline-link-macro-rx"></block>.</block>
   <block id="0b1338766341d9e4efb068789c59087a" category="inline-link-macro">Flujo de trabajo para empezar con NetApp Console</block>
-  <block id="a4b080650236b34a40c4af6fc3e19f10" category="list-text">El agente de la consola debe configurarse en la NetApp Console. Todos los clústeres de origen y destino deben estar en el mismo agente de la consola. Consulta la<block ref="7803a6edb330ab0992b6c2bdbd7b02cf" category="inline-link-macro-rx"></block> y la <block ref="60ce1b0a0c322e03a03b2c2641ba72c3" category="inline-link-macro-rx"></block>.</block>
   <block id="033ce09819d553e6a77430de2f0cc899" category="inline-link-macro">Agentes de consola</block>
   <block id="27c7051c6017205575df5ebdcc242391" category="paragraph">Para crear un agente de Console antes de usar Volume Caching, consulta la documentación de NetApp Console para <block ref="760d18c67ed0461ccd4efce45502f48f" category="inline-link-macro-rx"></block>.</block>
   <block id="0c798cc11f8ddc52d0bd3006eaa122fc" category="summary">NetApp ofrece soporte para la Console de diversas formas. Hay disponibles numerosas opciones gratuitas de autoayuda las 24x7, como artículos de la knowledgebase (KB) y un foro de la comunidad. Tu registro de soporte incluye soporte técnico remoto a través de tickets web.</block>
@@ -419,4 +401,20 @@
   <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">Este es un ID generado por el sistema que se asocia a tu correo electrónico. En la página *NSS Management*, puedes mostrar tu correo electrónico desde el menú <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block>.</block>
   <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">Si alguna vez necesitas actualizar tus tokens de credenciales de inicio de sesión, también hay una opción *Actualizar credenciales* en el menú <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block>.</block>
   <block id="b14d512a3c64fb5df16f6721b0603c63" category="paragraph">Al utilizar esta opción, se te pedirá que vuelvas a iniciar sesión. Ten en cuenta que el token de estas cuentas caduca a los 90 días. Se publicará una notificación para avisarte de esto.</block>
+  <block id="eab58e1d970237221383b09ffe1d5c86" category="doc">Preguntas frecuentes sobre NetApp Volume Caching</block>
+  <block id="e1d95a674799ededdc684d7223506d7b" category="doc">Más información sobre NetApp Volume Caching</block>
+  <block id="f2dd2401ff5c3188915c73da5a12702c" category="doc">Acceder a NetApp Volume Caching</block>
+  <block id="c3f67b582c44a6153a9332777610d257" category="doc">Requisitos previos para NetApp Volume Caching</block>
+  <block id="c41bb11b4cfa2e8457552c1e492ee1b7" category="list-text">El agente de Console debe configurarse en NetApp Console. Todos los clústeres de origen y de destino deben estar en el mismo agente de Console. Consulta <block ref="7803a6edb330ab0992b6c2bdbd7b02cf" category="inline-link-macro-rx"></block> y <block ref="60ce1b0a0c322e03a03b2c2641ba72c3" category="inline-link-macro-rx"></block>.</block>
+  <block id="2ef62921b9052488dc447fb605429a36" category="doc">Guía de inicio rápido para NetApp Volume Caching</block>
+  <block id="cf997587c175eab687f1c94d8e0dd275" category="list-text"><block ref="be4a66e39669afe0b43fafdc5b54ebdd" category="inline-link-macro-rx"></block>.</block>
+  <block id="fd06bc4b0fb6177a274a02d499c9a2f2" category="doc">Configura NetApp Volume Caching</block>
+  <block id="23a48427348f09c9c9ec57550deef657" category="doc">Avisos legales para NetApp Volume Caching</block>
+  <block id="f7a39f371e65086e9b9b3c39396dd0d6" category="doc">Limitaciones conocidas de NetApp Volume Caching</block>
+  <block id="8677fee464cec8ba0de99992db85ad7e" category="doc">Novedades en NetApp Volume Caching</block>
+  <block id="86d05b78bb98743e2602772c13a2e077" category="doc">Obtén ayuda con NetApp Volume Caching</block>
+  <block id="fd32fb93ba0bc85ef429d4f0f3334e9f" category="doc">Regístrate para obtener soporte de NetApp Volume Caching</block>
+  <block id="4e692b664686ba8be02357822db446b2" category="doc">Crear una caché con NetApp Volume Caching</block>
+  <block id="082dbbfa6d531e507360f64a0bb2e00e" category="doc">Gestiona una caché en NetApp Volume Caching</block>
+  <block id="c2a44dd0dc880198657072bcb1f11fb8" category="doc">Supervisa los trabajos de NetApp Volume Caching en la página Audit</block>
 </blocks>

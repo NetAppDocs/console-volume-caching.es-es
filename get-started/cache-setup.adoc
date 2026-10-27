@@ -4,7 +4,7 @@ permalink: get-started/cache-setup.html
 keywords: bluexp, Volume Caching, 
 summary: Para utilizar el almacenamiento en caché de volumen, realice unos pocos pasos para configurarlo. 
 ---
-= Configurar el almacenamiento en caché de volumen
+= Configura NetApp Volume Caching
 :hardbreaks:
 :allow-uri-read: 
 :icons: font

@@ -4,7 +4,7 @@ permalink: get-started/cache-faq.html
 keywords: Volume Caching faq, caching frequently asked questions 
 summary: Estas preguntas frecuentes pueden ayudarte si simplemente buscas una respuesta rápida a una pregunta. 
 ---
-= Preguntas frecuentes sobre el almacenamiento en caché de volumen
+= Preguntas frecuentes sobre NetApp Volume Caching
 :hardbreaks:
 :allow-uri-read: 
 :icons: font

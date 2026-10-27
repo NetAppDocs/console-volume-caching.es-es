@@ -4,7 +4,7 @@ permalink: get-started/cache-login.html
 keywords: bluexp login, Volume Caching log in 
 summary: Comience a utilizar el almacenamiento en caché de volumen accediendo al servicio en la NetApp Console. 
 ---
-= Acceso al almacenamiento en caché de volumen
+= Acceder a NetApp Volume Caching
 :hardbreaks:
 :allow-uri-read: 
 :icons: font
